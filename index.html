@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Chanda ❤️</title>
+
+<style>
+body {
+  background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+  color: #fceff9;
+  font-family: Arial;
+  text-align: center;
+  padding: 20px;
+}
+
+.box {
+  background: rgba(255,255,255,0.08);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+img {
+  border-radius: 15px;
+  width: 250px;
+  margin: 10px;
+}
+
+button {
+  padding: 10px;
+  border-radius: 10px;
+  margin: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>For My Chanda 🌙❤️</h1>
+
+<p id="typing"></p>
+
+<h2>How are you feeling? 💭</h2>
+
+<button onclick="msg1()">Sad</button>
+<button onclick="msg2()">Miss me</button>
+<button onclick="msg3()">Overthinking</button>
+<button onclick="msg4()">Happy</button>
+
+<br><br>
+
+<button onclick="secretMsg()">Don't click 👀</button>
+
+<h2>Meri Duniya ❤️</h2>
+<img id="slide" src="her1.jpg">
+
+</div>
+
+<p style="margin-top:40px;">
+Meri chanda… jab bhi tum udaas ho, yahan aa jana ❤️
+</p>
+
+<script>
+
+// typing text
+let text = "Meri pyari chanda... yeh tumhari safe place hai ❤️";
+let i = 0;
+
+function typeEffect() {
+  if (i < text.length) {
+    document.getElementById("typing").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typeEffect, 40);
+  }
+}
+typeEffect();
+
+// feelings
+function msg1() {
+  alert("Aww meri good girl… main hoon na ❤️");
+}
+
+function msg2() {
+  alert("Mujhe bhi tumhari yaad aati hai jaan 🫂");
+}
+
+function msg3() {
+  alert("Overthinking band karo meri chanda… tum perfect ho ❤️");
+}
+
+function msg4() {
+  alert("Meri good girl happy hai? 🥺❤️");
+}
+
+// secret
+function secretMsg() {
+  let pass = prompt("Password bolo 👀");
+  if(pass === "chanda") {
+    alert("I love you more than anything ❤️");
+  } else {
+    alert("Only for my chanda 😌");
+  }
+}
+
+// slideshow
+let images = ["her1.jpg", "her2.jpg", "her3.jpg"];
+let index = 0;
+
+function changeImage() {
+  index = (index + 1) % images.length;
+  document.getElementById("slide").src = images[index];
+}
+
+setInterval(changeImage, 3000);
+
+</script>
+
+</body>
+</html>
